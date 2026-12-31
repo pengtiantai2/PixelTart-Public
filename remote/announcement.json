@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "configVersion": 2,
+  "configVersion": 3,
   "announcement": {
-    "id": "community-002",
+    "id": "public-preview-061",
     "enabled": true,
     "level": "normal",
-    "title": "欢迎来到像素蛋挞工作台",
-    "subtitle": "社群与反馈",
-    "content": "欢迎打开像素蛋挞。我想把这款工具做成一个能放心修图、也愿意常打开的工作台。如果某张照片修起来不顺手，欢迎告诉我用了哪个功能、在哪一步卡住。每条具体的反馈，都能让我知道下一步该改哪里。\n\nQQ 交流群　1139787663（在 QQ 中搜索群号）\nB 站　ptt不是ppt_ · https://b23.tv/UcbwgR6\nGitHub · 公告与反馈\nhttps://github.com/pengtiantai2/PixelTart-Public\n微信、支付宝赞赏图可在上面的 GitHub 页面进入 remote/assets 查看。\n\n谢谢你愿意拿自己的照片来试。\n— pengtiantai2",
+    "title": "像素蛋挞公开预发布已开放",
+    "subtitle": "下载与社群",
+    "content": "欢迎来试用像素蛋挞。本轮更新修了二次打光里的轮廓和背景锯齿。遇到做得不够好的地方，欢迎告诉我用到的功能、软件版本和复现步骤。\n\n官网与下载　https://pengtiantai2.github.io/PixelTart-Public/\nQQ 交流群　1139787663（在 QQ 中搜索群号）\nB 站　ptt不是ppt_ · https://b23.tv/UcbwgR6\nGitHub · 公告与反馈\nhttps://github.com/pengtiantai2/PixelTart-Public\n\n谢谢你愿意拿自己的照片来试。\n— pengtiantai2",
     "buttonText": "进入工作台",
     "displayPolicy": "first_launch_or_new_announcement",
     "showCommunity": true
