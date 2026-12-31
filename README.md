@@ -1,9 +1,31 @@
-# 像素蛋挞公开配置
+# 像素蛋挞 PixelTart
 
-这里提供客户端可匿名读取的静态 JSON。像素蛋挞打开时读取配置索引及公告。公开文件包括公告、社群信息、赞赏图和关闭状态的更新配置。
+像素蛋挞是一款面向人像、写真和 Cosplay 的桌面修图软件。可以在同一个工作区选片、调色、精修、二次打光和批量导出，并保存可继续编辑的 PXDT 工程。
 
-## 发布公告
+[官方主页](https://pengtiantai2.github.io/PixelTart-Public/) · [查看预发布状态](https://github.com/pengtiantai2/PixelTart-Public/releases) · [安装与校验](docs/DOWNLOADS.md) · [开发日志](docs/CHANGELOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
 
-编辑 `remote/announcement.json`。新的公告使用新的 `announcement.id`，并将 `configVersion` 递增。设置 `enabled` 为 `false` 可以停止展示。公告使用纯文本。一则公告在同一客户端默认展示一次。
+![像素蛋挞工作台和社群联系窗口](docs/assets/workbench-preview.png)
 
-客户端入口是 `remote/app-config.json`。公告显示策略为 `first_launch_or_new_announcement`。离线时可以使用缓存，修图工作台可正常打开。更新配置目前关闭。
+## 开始使用
+
+| 平台 | 版本 |
+| --- | --- |
+| Windows x64 | MSI 安装包、ZIP 便携版 |
+| macOS Apple Silicon | macOS 15.5 或以上，预览 DMG。实机启动与公证待完成 |
+
+0.8.61 是准备中的 V1 预发布版本。安装包在完成二次打光边缘复核后上线。文件与校验值以 [GitHub Releases](https://github.com/pengtiantai2/PixelTart-Public/releases) 同一版本页面为准。
+
+## 修图工作流
+
+- **选片与调色**　从文件夹导入，按评分筛选，调整白平衡、影调、曲线和 HSL。支持主体与背景局部调整，也可按参考图统一组照色彩。
+- **人像与 Cosplay 精修**　调整肤质、面部形态和妆容，处理瑕疵、发色和碎发。自动分区支持手工加减，便于修正假发、头饰或浓妆带来的漏选。
+- **创意与交付**　在精修底图上用图层和蒙版做二次打光，保存衍生图后可回到精修继续调整。支持按需选择格式、尺寸和 JPEG 大小，也可设定快捷导出。
+- **原片对照**　放大到原尺寸检查唇缘、毛孔和发丝。按住画布右下角查看原片，松开回到当前效果。
+
+## 开发者与反馈
+
+像素蛋挞由 **pengtiantai2** 独立开发，重点是解决写真与 Cosplay 修图中常见的选区、皮肤质感与妆发问题，让调色、精修和交付能接在同一套工作流里。
+
+B 站 [**ptt不是ppt_**](https://b23.tv/UcbwgR6) · QQ **1139787663** · [GitHub](https://github.com/pengtiantai2) · [赞赏方式](https://github.com/pengtiantai2/PixelTart-Public/tree/main/remote/assets)
+
+反馈时请附软件版本、系统版本、涉及工具和复现步骤。公开反馈请使用有权分享的截图或裁片，并去除不需要公开的信息。[提交或查看反馈](https://github.com/pengtiantai2/PixelTart-Public/issues)
