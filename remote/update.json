@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "enabled": false,
+  "channel": "stable",
+  "latestVersion": "",
+  "manifestUrl": "",
+  "releaseNotesUrl": "",
+  "message": "自动更新尚未配置。"
+}

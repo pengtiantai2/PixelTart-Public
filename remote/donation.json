@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "updatedAt": "2026-12-31T00:00:00Z",
+  "donation": {
+    "enabled": true,
+    "title": "支持 PixelTart",
+    "message": "如果 PixelTart 曾为你的创作带来便利，欢迎请开发者喝杯咖啡。无论金额多少，都是对独立创作的一份认可。",
+    "wechat": {
+      "enabled": true,
+      "label": "微信赞赏",
+      "image": "assets/wechat-reward.webp"
+    },
+    "alipay": {
+      "enabled": true,
+      "label": "支付宝",
+      "image": "assets/alipay-reward.webp",
+      "displayAmount": "¥6.66"
+    }
+  }
+}

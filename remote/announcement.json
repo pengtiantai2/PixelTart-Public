@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "announcement": {
+    "id": "welcome-001",
+    "enabled": true,
+    "level": "normal",
+    "title": "给正在用像素蛋挞的你",
+    "subtitle": "像素蛋挞 · V1 发布准备",
+    "content": "谢谢你愿意拿自己的照片试用像素蛋挞。最初做这个工具，只是想让修图时少一点重复、多一点对细节的把握。做得越久，越知道嘴角的一点阴影、假发边的一根发丝，都值得认真看。\n\nV1 正在准备。我们会把已经验证的效果、还有差距的地方和下载方式写清楚。如果你曾告诉我哪里不好用，那条反馈已经在帮这款软件变得更好。\n\n谢谢你愿意陪它长大。\n— pengtiantai2",
+    "buttonText": "进入工作台",
+    "displayPolicy": "first_launch_or_new_announcement"
+  }
+}
