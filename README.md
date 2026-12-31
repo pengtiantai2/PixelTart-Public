@@ -2,7 +2,7 @@
 
 像素蛋挞是一款面向人像、写真和 Cosplay 的桌面修图软件。可以在同一个工作区选片、调色、精修、二次打光和批量导出，并保存可继续编辑的 PXDT 工程。
 
-[官方主页](https://pengtiantai2.github.io/PixelTart-Public/) · [下载 0.8.61 预发布版](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v0.8.61) · [安装与校验](docs/DOWNLOADS.md) · [开发日志](docs/CHANGELOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
+[官方主页](https://pengtiantai2.github.io/PixelTart-Public/) · [下载 0.8.61 预发布版](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v0.8.61) · [安装与校验](docs/DOWNLOADS.md) · [开发日志](docs/CHANGELOG.md) · [完整开发记录](docs/DEVLOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
 
 ![像素蛋挞工作台和社群联系窗口](docs/assets/workbench-preview.png)
 
@@ -28,6 +28,6 @@
 
 B 站 [**ptt不是ppt_**](https://b23.tv/UcbwgR6) · QQ **1139787663** · [GitHub](https://github.com/pengtiantai2) · [赞赏方式](https://github.com/pengtiantai2/PixelTart-Public/tree/main/remote/assets)
 
-一个人把各类照片和灯光条件反复核对，并不轻松。想一起改进人像算法、桌面开发、实拍测试或文档，欢迎进 QQ 群打个招呼。分享体验或自愿赞赏也都是支持。希望你用得开心。[读开发者来信](docs/DEVELOPER.md)
+一个人把各类照片和灯光条件反复核对，并不轻松。想一起改进人像算法、桌面开发、实拍测试或文档，欢迎进 QQ 群打个招呼。分享体验或自愿赞赏也都是支持。希望你用得开心。[读开发者来信](docs/DEVELOPER.md) · [读开发手记](docs/FIELD-NOTES.md)
 
 反馈时请附软件版本、系统版本、涉及工具和复现步骤。公开反馈请使用有权分享的截图或裁片，并去除不需要公开的信息。[提交或查看反馈](https://github.com/pengtiantai2/PixelTart-Public/issues)
