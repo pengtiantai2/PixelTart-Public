@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "configVersion": 3,
+  "configVersion": 4,
   "announcement": {
-    "id": "public-preview-061",
+    "id": "developer-letter-001",
     "enabled": true,
     "level": "normal",
-    "title": "像素蛋挞公开预发布已开放",
-    "subtitle": "下载与社群",
-    "content": "欢迎来试用像素蛋挞。本轮更新修了二次打光里的轮廓和背景锯齿。遇到做得不够好的地方，欢迎告诉我用到的功能、软件版本和复现步骤。\n\n官网与下载　https://pengtiantai2.github.io/PixelTart-Public/\nQQ 交流群　1139787663（在 QQ 中搜索群号）\nB 站　ptt不是ppt_ · https://b23.tv/UcbwgR6\nGitHub · 公告与反馈\nhttps://github.com/pengtiantai2/PixelTart-Public\n\n谢谢你愿意拿自己的照片来试。\n— pengtiantai2",
+    "title": "给使用像素蛋挞的你",
+    "subtitle": "开发者来信 · 欢迎一起做",
+    "content": "你好，我是 pengtiantai2，像素蛋挞的独立开发者。这一路做下来，最费力的往往是看似很小的问题。嘴角的一点阴影、假发边一根反光的发丝，都得换着照片在原尺寸反复看。一个人做这些并不轻松，我也确实需要帮助。\n\n如果你懂图像算法、桌面开发、模型部署或性能优化，欢迎来聊聊，一起把它做下去。愿意帮忙做实拍测试、记录问题或写文档的朋友也很欢迎。告诉我哪个步骤卡壳了，就是很具体的帮助。\n\n如果觉得好用，愿意反馈、分享给朋友，或自愿在「赞赏支持」请我喝杯咖啡，都在支持这款工具。谢谢你愿意拿自己的照片来试，希望你用得顺手，也用得开心。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\n站点与下载 · https://pengtiantai2.github.io/PixelTart-Public/\n\n— pengtiantai2",
     "buttonText": "进入工作台",
     "displayPolicy": "first_launch_or_new_announcement",
     "showCommunity": true

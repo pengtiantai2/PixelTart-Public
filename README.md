@@ -28,4 +28,6 @@
 
 B 站 [**ptt不是ppt_**](https://b23.tv/UcbwgR6) · QQ **1139787663** · [GitHub](https://github.com/pengtiantai2) · [赞赏方式](https://github.com/pengtiantai2/PixelTart-Public/tree/main/remote/assets)
 
+一个人把各类照片和灯光条件反复核对，并不轻松。想一起改进人像算法、桌面开发、实拍测试或文档，欢迎进 QQ 群打个招呼。分享体验或自愿赞赏也都是支持。希望你用得开心。[读开发者来信](docs/DEVELOPER.md)
+
 反馈时请附软件版本、系统版本、涉及工具和复现步骤。公开反馈请使用有权分享的截图或裁片，并去除不需要公开的信息。[提交或查看反馈](https://github.com/pengtiantai2/PixelTart-Public/issues)
