@@ -1,6 +1,6 @@
 # 下载、安装与校验
 
-[预发布进度](https://github.com/pengtiantai2/PixelTart-Public/releases) · [全部版本](https://github.com/pengtiantai2/PixelTart-Public/releases) · [官方主页](https://pengtiantai2.github.io/PixelTart-Public/)
+[0.8.61 V1 预发布页](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v0.8.61) · [全部版本](https://github.com/pengtiantai2/PixelTart-Public/releases) · [官方主页](https://pengtiantai2.github.io/PixelTart-Public/)
 
 ## 0.8.61 文件
 
@@ -11,7 +11,7 @@
 | macOS 15.5+，Apple Silicon | `PixelTart-0.8.61-macOS-arm64-preview.dmg` | 下载后打开 DMG，将应用拖到「应用程序」。此版本为预览，实机启动与公证待完成 |
 | SHA-256 | `PixelTart-0.8.61-SHA256SUMS.txt` | 从同一发布页下载，与安装包的散列值核对 |
 
-验收完成后，在发布页展开 **Assets**，点击相应的文件名下载。各平台的包体、签名和实机验证状态以该页的发布说明为准。
+在发布页展开 **Assets**，点击相应的文件名下载。各平台的包体、签名和实机验证状态以该页的发布说明为准。
 
 ## 核对文件
 

@@ -2,7 +2,7 @@
 
 像素蛋挞是一款面向人像、写真和 Cosplay 的桌面修图软件。可以在同一个工作区选片、调色、精修、二次打光和批量导出，并保存可继续编辑的 PXDT 工程。
 
-[官方主页](https://pengtiantai2.github.io/PixelTart-Public/) · [查看预发布状态](https://github.com/pengtiantai2/PixelTart-Public/releases) · [安装与校验](docs/DOWNLOADS.md) · [开发日志](docs/CHANGELOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
+[官方主页](https://pengtiantai2.github.io/PixelTart-Public/) · [下载 0.8.61 预发布版](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v0.8.61) · [安装与校验](docs/DOWNLOADS.md) · [开发日志](docs/CHANGELOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
 
 ![像素蛋挞工作台和社群联系窗口](docs/assets/workbench-preview.png)
 
@@ -13,7 +13,7 @@
 | Windows x64 | MSI 安装包、ZIP 便携版 |
 | macOS Apple Silicon | macOS 15.5 或以上，预览 DMG。实机启动与公证待完成 |
 
-0.8.61 是准备中的 V1 预发布版本。安装包在完成二次打光边缘复核后上线。文件与校验值以 [GitHub Releases](https://github.com/pengtiantai2/PixelTart-Public/releases) 同一版本页面为准。
+0.8.61 是 V1 公开预发布版，本次修复二次打光的轮廓和背景锯齿。文件与校验值以 [GitHub Releases](https://github.com/pengtiantai2/PixelTart-Public/releases) 同一版本页面为准。
 
 ## 修图工作流
 
