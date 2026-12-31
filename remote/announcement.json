@@ -9,6 +9,7 @@
     "subtitle": "社群与反馈",
     "content": "欢迎打开像素蛋挞。我想把这款工具做成一个能放心修图、也愿意常打开的工作台。如果某张照片修起来不顺手，欢迎告诉我用了哪个功能、在哪一步卡住。每条具体的反馈，都能让我知道下一步该改哪里。\n\nQQ 交流群　1139787663（在 QQ 中搜索群号）\nB 站　ptt不是ppt_ · https://b23.tv/UcbwgR6\nGitHub · 公告与反馈\nhttps://github.com/pengtiantai2/PixelTart-Public\n微信、支付宝赞赏图可在上面的 GitHub 页面进入 remote/assets 查看。\n\n谢谢你愿意拿自己的照片来试。\n— pengtiantai2",
     "buttonText": "进入工作台",
-    "displayPolicy": "first_launch_or_new_announcement"
+    "displayPolicy": "first_launch_or_new_announcement",
+    "showCommunity": true
   }
 }
