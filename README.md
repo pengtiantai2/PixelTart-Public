@@ -2,22 +2,25 @@
 
 像素蛋挞是一款面向人像、写真和 Cosplay 的桌面修图软件。可以在同一个工作区选片、调色、精修、二次打光和批量导出，并保存可继续编辑的 PXDT 工程。
 
-[主页](https://pengtiantai2.github.io/PixelTart-Public/) · [1.0.0 发行说明](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.0) · [安装与校验](docs/DOWNLOADS.md) · [上手指南](docs/QUICK-START.md) · [开发记录](docs/DEVLOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
+[主页](https://pengtiantai2.github.io/PixelTart-Public/) · [1.0.1 发行说明](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.1) · [安装与校验](docs/DOWNLOADS.md) · [上手指南](docs/QUICK-START.md) · [开发记录](docs/DEVLOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
 
-## 下载 1.0.0
+## 下载 1.0.1
 
 | 平台 | 直接下载 | 使用说明 |
 | --- | --- | --- |
-| Windows x64 | [安装版 MSI](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-win-x64.msi) · [便携版 ZIP](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-win-x64.zip) | 日常使用推荐 MSI。便携包需要先完整解压 |
-| Mac Apple Silicon | [预览版 DMG](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-macOS-arm64-preview.dmg) | macOS 15.5 或以上，暂未做真机启动和公证 |
+| Windows x64 | [安装版 MSI](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-win-x64.msi) · [便携版 ZIP](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-win-x64.zip) | 日常使用推荐 MSI。便携包需要先完整解压 |
+| Mac Apple Silicon | [预览版 DMG](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-macOS-arm64-preview.dmg) | macOS 15.5 或以上，暂未做真机启动和公证 |
 
-下载后可核对 [SHA-256 清单](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-SHA256SUMS.txt)。Windows 版本尚未商业签名。旧工程请先保存副本。
+下载后可核对 [SHA-256 清单](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-SHA256SUMS.txt)。Windows 版本尚未商业签名。旧工程请先保存副本。
 
-## 这次重点改了什么
+## 1.0.1 里的变化
 
-- 改善假发外缘、耳机后方和手臂旁的细丝清理，避免人物和背景对同一个像素重复修复。补强衣服印花保护。本机测了 22 张实拍，人物和背景分别计算，合计耗时的中位数从 0.8.64 的 2.99 秒降至 1.17 秒，不含导入、识别和导出。
-- 处理嘴角小瑕疵时沿唇缘找过渡，同时区分唇内高光和皮肤反光。对远侧眼睛、局部遮挡、眉毛和下睫毛分别判断，减少眼妆和头发互相影响。
-- 优化脸颈亮度衔接、小窗口下的滑块定位和拖动灯位后的等待。可用 [逐项查询](https://pengtiantai2.github.io/PixelTart-Public/verification.html) 查看本机参数响应、功能对照和已知缺项。
+- **祛碎发**　原生 RAW 下重新检查假发外的大束弧线、耳机后面的交叉亮丝和手臂旁的断丝。沿原片轮廓收尾，减少硬切和锯齿，同时保护主发束、肩带和衣物纹理。
+- **画布放大**　修正发丝在 120%、150% 等倍率下出现的显示台阶。100% 保留原片采样，导出不受画布缩放影响。
+- **眼部定位**　刘海挡住上眼睑时，会复查露出的虹膜和眼角。已修过的照片可选中漏检的一侧，点「重新识别这只眼」。保留另一只眼的定位和原有调整，支持撤销。
+- **眼白**　分别判断内外眼角的亮度，避开虹膜、下眼睑和细发。强遮挡、极暗眼睛和衣料上的低反光细丝仍可能漏检，建议放大到 100% 对照。
+
+**从旧工程升级**　建议先另存 PXDT。旧工程已经使用的去碎发参数会保留原有成片。到「人像 → 头发调整 → 祛碎发」点「应用新版」即可保留原来的强度并重新计算。新图点「一键净发」可以同时处理人物和背景，之后可分别调整。
 
 ![像素蛋挞工作台和社群联系窗口](docs/assets/workbench-preview.png)
 
@@ -32,7 +35,7 @@
 
 像素蛋挞由 **pengtiantai2** 独立开发，重点是解决写真与 Cosplay 修图中常见的选区、皮肤质感与妆发问题，让调色、精修和交付能接在同一套工作流里。
 
-B 站 [**ptt不是ppt_**](https://b23.tv/UcbwgR6) · QQ **1139787663** · [GitHub](https://github.com/pengtiantai2) · [赞赏方式](https://github.com/pengtiantai2/PixelTart-Public/tree/main/remote/assets)
+B 站 [**ptt不是ppt_**](https://b23.tv/UcbwgR6) · [X / Twitter @Horshark_PTT](https://x.com/Horshark_PTT) · QQ **1139787663** · [GitHub](https://github.com/pengtiantai2) · [赞赏方式](https://github.com/pengtiantai2/PixelTart-Public/tree/main/remote/assets)
 
 一个人把各类照片和灯光条件反复核对，并不轻松。想一起改进人像算法、桌面开发、实拍测试或文档，欢迎进 QQ 群打个招呼。分享体验或自愿赞赏也都是支持。希望你用得开心。[读开发者来信](docs/DEVELOPER.md) · [读开发手记](docs/FIELD-NOTES.md)
 

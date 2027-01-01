@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "configVersion": 2,
+  "configVersion": 3,
   "enabled": false,
   "channel": "stable",
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.0.1",
   "manifestUrl": "",
-  "releaseNotesUrl": "https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.0",
-  "message": "请通过 GitHub 发布页手动下载 1.0.0。软件不会自动替换安装文件。"
+  "releaseNotesUrl": "https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.1",
+  "message": "请通过 GitHub 发布页手动下载 1.0.1。软件不会自动替换安装文件。"
 }

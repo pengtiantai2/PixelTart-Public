@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "configVersion": 5,
+  "configVersion": 6,
   "announcement": {
-    "id": "pixeltart-v1-letter",
+    "id": "pixeltart-101-eyes",
     "enabled": true,
     "level": "normal",
-    "title": "像素蛋挞 1.0，感谢有你",
+    "title": "像素蛋挞 1.0.1，写给认真看细节的你",
     "subtitle": "开发者来信 · QQ 交流群 1139787663",
-    "content": "你好，我是 pengtiantai2。还记得有人把照片放得很大，指给我看耳机后面那几根没去掉的碎发。为了让它们消失，又不把假发和衣料一起抹平，我换了许多张照片，一遍遍回到原尺寸看。谢谢每个愿意回来告诉我哪里还不好用的人。\n\n这一版重点改了碎发、眼妆和肤色衔接。遇到遮挡、反光或很复杂的妆造，仍有可能漏选。欢迎带着参数和局部对比来群里聊，照片记得先遮好隐私。\n\n独自开发挺辛苦，我也需要帮手。如果你懂图像算法、桌面开发或性能优化，或愿意帮忙测试、写文档，欢迎加入。分享给朋友、反馈问题，或自愿在「赞赏支持」请我喝杯咖啡，都能帮我继续做下去。希望你用得开心，修出自己喜欢的照片。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\n站点与下载 · https://pengtiantai2.github.io/PixelTart-Public/\n\n— pengtiantai2",
+    "content": "你好，我是 pengtiantai2。发布 1.0 后，我收到了几张放到原尺寸的截图。耳机后面还绕着几根发丝，刘海下明明能看见两只眼睛，滑块却只改了一边。这些地方本来就该由软件多做一步。谢谢你愿意指出来。\n\n这次我重新调了去碎发、眼部定位和眼白过渡。打开已经调过的旧工程，如果有一只眼睛没跟上，可以到「眼部定位」选中那一侧，点「重新识别这只眼」。原来的调整会保留。复杂遮挡仍可能漏选，欢迎带着局部对比来群里聊，记得先遮好隐私。\n\n独自开发挺辛苦，我也需要帮手。如果你懂图像算法、桌面开发或性能优化，或愿意帮忙测试、写文档，欢迎加入。分享给朋友、反馈问题，或自愿在「赞赏支持」请我喝杯咖啡，都能帮我继续做下去。希望你用得开心，修出自己喜欢的照片。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\nX / Twitter @Horshark_PTT · https://x.com/Horshark_PTT\n站点与下载 · https://pengtiantai2.github.io/PixelTart-Public/\n\n— pengtiantai2",
     "buttonText": "进入工作台",
     "displayPolicy": "first_launch_or_new_announcement",
     "showCommunity": true

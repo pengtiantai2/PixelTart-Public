@@ -8,4 +8,4 @@
 
 如果它帮到了你，反馈、分享给朋友，或者在软件里的「赞赏支持」自愿请我喝杯咖啡，都是对这份独立开发的支持。谢谢你愿意用自己的照片来检验它。希望像素蛋挞能让你的修图过程顺手一点，也希望你用得开心。
 
-QQ 交流群 **1139787663** · [B 站 ptt不是ppt_](https://b23.tv/UcbwgR6) · [在 GitHub 交流](https://github.com/pengtiantai2/PixelTart-Public/issues) · [官方下载](https://pengtiantai2.github.io/PixelTart-Public/)
+QQ 交流群 **1139787663** · [B 站 ptt不是ppt_](https://b23.tv/UcbwgR6) · [X / Twitter @Horshark_PTT](https://x.com/Horshark_PTT) · [在 GitHub 交流](https://github.com/pengtiantai2/PixelTart-Public/issues) · [官方下载](https://pengtiantai2.github.io/PixelTart-Public/)

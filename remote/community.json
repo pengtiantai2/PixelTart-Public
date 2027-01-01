@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "configVersion": 2,
-  "updatedAt": "2026-12-31T15:01:11Z",
+  "configVersion": 3,
+  "updatedAt": "2027-01-01T11:46:26Z",
   "community": {
     "qqGroupNumber": "1139787663",
     "qqGroupUrl": "",
     "github": "https://github.com/pengtiantai2/PixelTart-Public",
     "bilibili": "https://b23.tv/UcbwgR6",
     "bilibiliLabel": "ptt不是ppt_'s Space",
-    "homepage": "https://pengtiantai2.github.io/PixelTart-Public/"
+    "homepage": "https://pengtiantai2.github.io/PixelTart-Public/",
+    "twitter": "https://x.com/Horshark_PTT",
+    "twitterLabel": "@Horshark_PTT"
   }
 }

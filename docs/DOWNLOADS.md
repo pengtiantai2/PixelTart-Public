@@ -1,19 +1,21 @@
 # 下载、安装与校验
 
-[1.0.0 发布页](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.0) · [上手指南](QUICK-START.md) · [全部版本](https://github.com/pengtiantai2/PixelTart-Public/releases) · [官方主页](https://pengtiantai2.github.io/PixelTart-Public/)
+[1.0.1 发布页](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.1) · [上手指南](QUICK-START.md) · [全部版本](https://github.com/pengtiantai2/PixelTart-Public/releases) · [官方主页](https://pengtiantai2.github.io/PixelTart-Public/)
 
-## 1.0.0 文件
+## 1.0.1 文件
 
 | 系统 | 文件 | 用法 |
 | --- | --- | --- |
-| Windows x64 | [PixelTart-1.0.0-win-x64.msi](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-win-x64.msi) | 下载后按安装向导操作 |
-| Windows x64 | [PixelTart-1.0.0-win-x64.zip](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-win-x64.zip) | 完整解压到一个文件夹，再运行其中的 PixelTart |
-| macOS 15.5+，Apple Silicon | [PixelTart-1.0.0-macOS-arm64-preview.dmg](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-macOS-arm64-preview.dmg) | 下载后打开 DMG，将应用拖到「应用程序」。此版本为预览，实机启动与公证待完成 |
-| SHA-256 | [PixelTart-1.0.0-SHA256SUMS.txt](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.0/PixelTart-1.0.0-SHA256SUMS.txt) | 从同一发布页下载，与安装包的散列值核对 |
+| Windows x64 | [PixelTart-1.0.1-win-x64.msi](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-win-x64.msi) | 下载后按安装向导操作 |
+| Windows x64 | [PixelTart-1.0.1-win-x64.zip](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-win-x64.zip) | 完整解压到一个文件夹，再运行其中的 PixelTart |
+| macOS 15.5+，Apple Silicon | [PixelTart-1.0.1-macOS-arm64-preview.dmg](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-macOS-arm64-preview.dmg) | 下载后打开 DMG，将应用拖到「应用程序」。此版本为预览，实机启动与公证待完成 |
+| SHA-256 | [PixelTart-1.0.1-SHA256SUMS.txt](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-SHA256SUMS.txt) | 从同一发布页下载，与安装包的散列值核对 |
 
 在发布页展开 **Assets**，点击相应的文件名下载。各平台的包体、签名和实机验证状态以该页的发布说明为准。
 
 ## 开始编辑
+
+**从旧工程升级**　建议先另存 PXDT。旧工程已经使用的去碎发参数会保留原有成片。到「人像 → 头发调整 → 祛碎发」点「应用新版」即可保留原来的强度并重新计算。新图点「一键净发」可以同时处理人物和背景，之后可分别调整。
 
 从文件夹导入几张照片，给留片加星，进入精修。先看人脸定位、皮肤和头发选区，再拉动需要的滑块。按住右下角的原图按钮可以检查变化，松开恢复。需要在下次继续调整时，请另外保存 PXDT 工程。
 
@@ -30,13 +32,13 @@
 Windows PowerShell
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\PixelTart-1.0.0-win-x64.msi'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\PixelTart-1.0.1-win-x64.msi'
 ```
 
 macOS 终端
 
 ```sh
-shasum -a 256 PixelTart-1.0.0-macOS-arm64-preview.dmg
+shasum -a 256 PixelTart-1.0.1-macOS-arm64-preview.dmg
 ```
 
 建议保留原片和工程副本，先用少量照片检查工作流。安装后可以先导入一张照片，拖动一个常用滑块，再导出一份新文件检查预览与成片。需要继续修改时，记得保存 PXDT 工程。
