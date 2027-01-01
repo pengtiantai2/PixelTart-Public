@@ -4,18 +4,28 @@
 
 像素蛋挞是一款面向人像、写真和 Cosplay 的桌面修图软件。可以在同一个工作区选片、调色、精修、二次打光和批量导出，并保存可继续编辑的 PXDT 工程。
 
-[主页](https://pengtiantai2.github.io/PixelTart-Public/) · [1.0.1 发行说明](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.1) · [安装与校验](docs/DOWNLOADS.md) · [上手指南](docs/QUICK-START.md) · [开发记录](docs/DEVLOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
+[主页](https://pengtiantai2.github.io/PixelTart-Public/) · [1.0.2 发行说明](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.2) · [安装与校验](docs/DOWNLOADS.md) · [上手指南](docs/QUICK-START.md) · [开发记录](docs/DEVLOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
 
-## 下载 1.0.1
+## 下载 1.0.2
 
 | 平台 | 直接下载 | 使用说明 |
 | --- | --- | --- |
-| Windows x64 | [安装版 MSI](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-win-x64.msi) · [便携版 ZIP](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-win-x64.zip) | 日常使用推荐 MSI。便携包需要先完整解压 |
-| Mac Apple Silicon | [预览版 DMG](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-macOS-arm64-preview.dmg) | macOS 15.5 或以上，暂未做真机启动和公证 |
+| Windows x64 | [安装版 MSI](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.2/PixelTart-1.0.2-win-x64.msi) · [便携版 ZIP](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.2/PixelTart-1.0.2-win-x64.zip) | 日常使用推荐 MSI。便携包需要先完整解压 |
+| Mac Apple Silicon | [预览版 DMG](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.2/PixelTart-1.0.2-macOS-arm64-preview.dmg) | macOS 15.5 或以上，暂未做真机启动和公证 |
 
-下载后可核对 [SHA-256 清单](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.1/PixelTart-1.0.1-SHA256SUMS.txt)。Windows 版本尚未商业签名。旧工程请先保存副本。
+下载后可核对 [SHA-256 清单](https://github.com/pengtiantai2/PixelTart-Public/releases/download/v1.0.2/PixelTart-1.0.2-SHA256SUMS.txt)。Windows 版本尚未商业签名。旧工程请先保存副本。
 
-## 1.0.1 里的变化
+## 换一种语言，接着修这张照片
+
+打开主菜单的 **界面语言 / Language**，可直接选择 **简体中文、繁體中文、English、日本語、한국어**。也可以在「首选项」右上角选择后点「保存设置」。软件会记住选择。调整中的照片、参数和撤销历史都会保留。
+
+[切换语言图解 · Language guide · 言語設定 · 언어 설정](docs/LANGUAGES.md)
+
+- 在搜索框中输入当前界面语言或简体中文工具名，都能定位到对应功能。
+- 公告里的「点击下载最新版本」会打开官方下载区，由你选择安装包。
+- 本次沿用 1.0.1 的修图算法。五种语言下导出的同一份测试工程都与旧版 PNG 完全一致。[查看本轮验证](docs/VALIDATION.md)
+
+## 上一版 1.0.1 的人像更新
 
 - **祛碎发**　原生 RAW 下重新检查假发外的大束弧线、耳机后面的交叉亮丝和手臂旁的断丝。沿原片轮廓收尾，减少硬切和锯齿，同时保护主发束、肩带和衣物纹理。
 - **画布放大**　修正发丝在 120%、150% 等倍率下出现的显示台阶。100% 保留原片采样，导出不受画布缩放影响。

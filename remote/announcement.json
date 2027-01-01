@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "configVersion": 7,
+  "configVersion": 8,
   "announcement": {
-    "id": "pixeltart-101-download",
+    "id": "pixeltart-102-languages",
     "enabled": true,
     "level": "normal",
-    "title": "像素蛋挞 1.0.1 已发布",
+    "title": "像素蛋挞 1.0.2，用你熟悉的语言修图",
     "subtitle": "开发者来信 · QQ 交流群 1139787663",
-    "content": "点「社群与支持」→ GitHub「打开项目」\n在首页点「点击下载最新版本」，选择 Windows 或 Mac。\n也可以复制下方网址，在浏览器打开\nhttps://pengtiantai2.github.io/PixelTart-Public/#download\n\n你好，我是 pengtiantai2。发布 1.0 后，我收到了几张放到原尺寸的截图。耳机后面还绕着几根发丝，刘海下明明能看见两只眼睛，滑块却只改了一边。这些地方本来就该由软件多做一步。谢谢你愿意指出来。\n\n这次我重新调了去碎发、眼部定位和眼白过渡。打开已经调过的旧工程，如果有一只眼睛没跟上，可以到「眼部定位」选中那一侧，点「重新识别这只眼」。原来的调整会保留。复杂遮挡仍可能漏选，欢迎带着局部对比来群里聊，记得先遮好隐私。\n\n独自开发挺辛苦，我也需要帮手。如果你懂图像算法、桌面开发或性能优化，或愿意帮忙测试、写文档，欢迎加入。分享给朋友、反馈问题，或自愿在「赞赏支持」请我喝杯咖啡，都能帮我继续做下去。希望你用得开心，修出自己喜欢的照片。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\nX / Twitter @Horshark_PTT · https://x.com/Horshark_PTT\n站点与下载 · https://pengtiantai2.github.io/PixelTart-Public/\n\n— pengtiantai2",
+    "content": "你好，我是 pengtiantai2。这次把像素蛋挞的界面整理成了五种语言。打开「首选项 → 界面语言」，选好后点「保存设置」就能切换。照片还在原处，刚调好的参数也会保留。\n\n更新请点「点击下载最新版本」。如果看不到这个按钮，点「社群与支持」→ GitHub「打开项目」，再点首页的下载链接。\nhttps://pengtiantai2.github.io/PixelTart-Public/#download\n\n一个人开发，最怕那些我觉得顺手、你用起来却费劲的小地方被漏掉。如果哪个词别扭、哪行字被截断，欢迎带着界面截图来告诉我，记得遮住隐私。也欢迎熟悉摄影、翻译、图像算法或桌面开发的朋友加入。你的反馈、分享和自愿赞赏，都在帮我继续做下去。谢谢你，愿你修图时多一点轻松。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\nX / Twitter @Horshark_PTT · https://x.com/Horshark_PTT\n\n— pengtiantai2",
     "buttonText": "进入工作台",
     "displayPolicy": "first_launch_or_new_announcement",
     "showCommunity": true

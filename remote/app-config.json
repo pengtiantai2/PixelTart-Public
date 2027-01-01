@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 4,
-  "updatedAt": "2027-01-01T11:56:40Z",
+  "configVersion": 5,
+  "updatedAt": "2027-01-01T12:31:07Z",
   "app": {
     "id": "PixelTart",
     "displayName": "PixelTart"
