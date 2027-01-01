@@ -1,5 +1,7 @@
 # 像素蛋挞 PixelTart
 
+**[↓ 点击下载最新版本](https://pengtiantai2.github.io/PixelTart-Public/#download)**　Windows 安装版、便携版与 Mac 预览版
+
 像素蛋挞是一款面向人像、写真和 Cosplay 的桌面修图软件。可以在同一个工作区选片、调色、精修、二次打光和批量导出，并保存可继续编辑的 PXDT 工程。
 
 [主页](https://pengtiantai2.github.io/PixelTart-Public/) · [1.0.1 发行说明](https://github.com/pengtiantai2/PixelTart-Public/releases/tag/v1.0.1) · [安装与校验](docs/DOWNLOADS.md) · [上手指南](docs/QUICK-START.md) · [开发记录](docs/DEVLOG.md) · [验证报告](docs/VALIDATION.md) · [技术概览](docs/ARCHITECTURE.md)
