@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "configVersion": 4,
+  "configVersion": 5,
   "announcement": {
-    "id": "developer-letter-001",
+    "id": "pixeltart-v1-letter",
     "enabled": true,
     "level": "normal",
-    "title": "给使用像素蛋挞的你",
-    "subtitle": "开发者来信 · 欢迎一起做",
-    "content": "你好，我是 pengtiantai2，像素蛋挞的独立开发者。这一路做下来，最费力的往往是看似很小的问题。嘴角的一点阴影、假发边一根反光的发丝，都得换着照片在原尺寸反复看。一个人做这些并不轻松，我也确实需要帮助。\n\n如果你懂图像算法、桌面开发、模型部署或性能优化，欢迎来聊聊，一起把它做下去。愿意帮忙做实拍测试、记录问题或写文档的朋友也很欢迎。告诉我哪个步骤卡壳了，就是很具体的帮助。\n\n如果觉得好用，愿意反馈、分享给朋友，或自愿在「赞赏支持」请我喝杯咖啡，都在支持这款工具。谢谢你愿意拿自己的照片来试，希望你用得顺手，也用得开心。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\n站点与下载 · https://pengtiantai2.github.io/PixelTart-Public/\n\n— pengtiantai2",
+    "title": "像素蛋挞 1.0，感谢有你",
+    "subtitle": "开发者来信 · QQ 交流群 1139787663",
+    "content": "你好，我是 pengtiantai2。还记得有人把照片放得很大，指给我看耳机后面那几根没去掉的碎发。为了让它们消失，又不把假发和衣料一起抹平，我换了许多张照片，一遍遍回到原尺寸看。谢谢每个愿意回来告诉我哪里还不好用的人。\n\n这一版重点改了碎发、眼妆和肤色衔接。遇到遮挡、反光或很复杂的妆造，仍有可能漏选。欢迎带着参数和局部对比来群里聊，照片记得先遮好隐私。\n\n独自开发挺辛苦，我也需要帮手。如果你懂图像算法、桌面开发或性能优化，或愿意帮忙测试、写文档，欢迎加入。分享给朋友、反馈问题，或自愿在「赞赏支持」请我喝杯咖啡，都能帮我继续做下去。希望你用得开心，修出自己喜欢的照片。\n\nQQ 交流群 1139787663\nB 站 ptt不是ppt_ · https://b23.tv/UcbwgR6\n站点与下载 · https://pengtiantai2.github.io/PixelTart-Public/\n\n— pengtiantai2",
     "buttonText": "进入工作台",
     "displayPolicy": "first_launch_or_new_announcement",
     "showCommunity": true
