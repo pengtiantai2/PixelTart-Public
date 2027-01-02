@@ -33,7 +33,9 @@ function reset(isCompare,term=''){
  $('query').value=term;draw()
 }
 function draw(){
- let keys=$('query').value.trim().toLowerCase().split(/\s+/);
+ const keys=$('query').value.trim().toLowerCase().split(/\s+/).map(key=>
+  /^\d{1,3}(?:[,，]\d{3})+$/.test(key)?key.replace(/[,，]/g,''):key
+ );
  const visible=rows.filter(r=>(!$('group').value||r[1]===$('group').value)&&(!$('kind').value||r[3]===$('kind').value)&&keys.every(x=>r.join(' ').toLowerCase().includes(x)));
  $('n').textContent=visible.length+' / '+rows.length+' 项';$('body').replaceChildren();
  if(!visible.length){let row=document.createElement('tr'),t=el('td','没有匹配项，请尝试缩短关键词。');t.className='no';t.colSpan=compare?8:11;row.append(t);$('body').append(row)}
@@ -41,15 +43,31 @@ function draw(){
  let tr=el('tr','');
  r.forEach((v,j)=>{let td=el('td',typeof v==='number'?v.toLocaleString('zh-CN'):v);
  if(j===3)td.className=['已检出','用途对应'].includes(v)?'pos':v.startsWith('缺')?'gap':'warn';
- if(compare&&j===5&&v!=='—'){td.replaceChildren(...v.split(' ').map(k=>{let b=el('button',k);b.className='tag';b.onclick=()=>reset(false,k);return b}))}
+ if(compare&&j===5&&v!=='—'){td.replaceChildren(...v.split(' ').map(k=>{let b=el('button',k);b.className='tag';b.onclick=()=>navigate('#'+k);return b}))}
  tr.append(td)});
  $('body').append(tr)
  }
  $('wrap').scrollTo(0,0)
 }
-$('ctrl').onclick=()=>reset(false);$('comp').onclick=()=>reset(true);$('clear').onclick=()=>reset(compare);$('query').oninput=$('group').onchange=$('kind').onchange=draw;
+$('ctrl').onclick=()=>navigate('');
+$('comp').onclick=()=>navigate('#compare');
+$('clear').onclick=()=>navigate(compare?'#compare':'');
+$('query').oninput=$('group').onchange=$('kind').onchange=()=>{
+ syncHash(compare?'#compare':'');
+ draw();
+};
 const filters=new Map([['#hair','祛碎发'],['#dye','发色'],['#lip','唇妆'],['#spots','祛痘'],['#body','身体'],['#missing','缺少对应项']]);
-function entry(hash){reset(hash==='#missing',filters.get(hash)||'')}
+function syncHash(hash){
+ if(location.hash!==hash)history.replaceState(history.state,'',location.href.split('#')[0]+hash);
+}
+function navigate(hash){
+ syncHash(hash);
+ entry(hash);
+}
+function entry(hash){
+ const term=filters.get(hash)||(/^#T\d{3}$/.test(hash)?hash.slice(1):'');
+ reset(hash==='#missing'||hash==='#compare',term);
+}
 document.querySelectorAll('.shortcuts a').forEach(a=>a.onclick=()=>{if(location.hash===a.hash)entry(a.hash)});
 window.addEventListener('hashchange',()=>entry(location.hash));entry(location.hash);
 </script></html>
